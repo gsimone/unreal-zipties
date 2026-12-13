@@ -1,0 +1,15 @@
+{
+  "FileVersion": 3,
+  "Version": 5,
+  "VersionName": "0.1.4",
+  "FriendlyName": "Blueprint Zip Ties",
+  "Description": "Bundle Blueprint wires without changing the graph. Ctrl+Alt+Z over a Blueprint for commands.",
+  "Category": "Editor",
+  "CreatedBy": "Gianmarco Simone",
+  "EnabledByDefault": true,
+  "CanContainContent": false,
+  "IsBetaVersion": true,
+  "Modules": [
+    { "Name": "ZipTies", "Type": "EditorNoCommandlet", "LoadingPhase": "PostEngineInit" }
+  ]
+}

@@ -1,0 +1,12 @@
+.DS_Store
+.vs/
+.idea/
+*.sln
+*.suo
+*.VC.db
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+/build/
+/dist/
